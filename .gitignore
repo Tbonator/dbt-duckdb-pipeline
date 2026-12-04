@@ -18,3 +18,5 @@ logs/
 
 # dbt generated files
 .user.yml
+
+docs/
