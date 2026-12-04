@@ -127,7 +127,7 @@ uv run dbt docs serve
 ├── analytics/
 │   ├── dbt_project.yml
 │   └── models/                       # sources, staging, marts, schema.yml
-└── scripts/download_data.py          # fetch raw parquet before build
+└── scripts/script.py          # fetch raw parquet before build
 ```
 
 ---
